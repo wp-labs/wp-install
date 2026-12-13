@@ -1,21 +1,21 @@
 {
-  "version": "v0.42.1-alpha",
+  "version": "v0.42.2-alpha",
   "channel": "alpha",
-  "published_at": "2026-12-12T16:36:07Z",
-  "git_ref": "v0.42.1-alpha",
-  "git_commit": "00e2f17bd8929d9c54eff926671aa5ca4d005672",
+  "published_at": "2026-12-13T02:23:14Z",
+  "git_ref": "v0.42.2-alpha",
+  "git_commit": "4eecaa230f6eceb20b43919c0526c8cb7f1f1529",
   "assets": {
     "aarch64-apple-darwin": {
-      "url": "https://github.com/wp-labs/warp-parse/releases/download/v0.42.1-alpha/warp-parse-v0.42.1-alpha-aarch64-apple-darwin.tar.gz",
-      "sha256": "dba6a53d2d3ad942d2df93032f99ea1ff47cf4b0e7ad2aa5be9a1f77d938d384"
+      "url": "https://github.com/wp-labs/warp-parse/releases/download/v0.42.2-alpha/warp-parse-v0.42.2-alpha-aarch64-apple-darwin.tar.gz",
+      "sha256": "80117b500d7fb233a5553c25c06bd669549a287e2359d45bf1124f40cb796eb9"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/wp-labs/warp-parse/releases/download/v0.42.1-alpha/warp-parse-v0.42.1-alpha-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "2604c53e56b009fb1508bbcf402be2ffe7b2a762689ac47045afbba183ced22b"
+      "url": "https://github.com/wp-labs/warp-parse/releases/download/v0.42.2-alpha/warp-parse-v0.42.2-alpha-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "76d5521bf4320346fe01b17ad787e0bfd7e85aae45d3f083cd7728fe955af583"
     },
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/wp-labs/warp-parse/releases/download/v0.42.1-alpha/warp-parse-v0.42.1-alpha-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "7a7fde57bb27df1ea25d56c1f568b19032ce0ee2084bf515ef8e033b3230c566"
+      "url": "https://github.com/wp-labs/warp-parse/releases/download/v0.42.2-alpha/warp-parse-v0.42.2-alpha-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "ac71d2f185f5f406b57be79d44b1e16fee86224bdfb6ca567b85568f04f6c30a"
     }
   }
 }
